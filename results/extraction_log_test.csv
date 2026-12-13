@@ -1,0 +1,10 @@
+﻿class,video,fps,frames,detected,detected_ratio
+jumpingjacks,jumpingjacks_test_back.mp4,30.0,587,587,1.0
+jumpingjacks,jumpingjacks_test_front.mp4,30.0,618,618,1.0
+jumpingjacks,jumpingjacks_test_side.mp4,30.0,547,547,1.0
+overheadextensions,overheadextensions_test_back.mp4,30.0,687,687,1.0
+overheadextensions,overheadextensions_test_front.mp4,30.0,654,654,1.0
+overheadextensions,overheadextensions_test_side.mp4,30.0,669,669,1.0
+squat,squat_test_back.mp4,30.0,672,672,1.0
+squat,squat_test_front.mp4,30.0,767,767,1.0
+squat,squat_test_side.mp4,30.0,570,570,1.0

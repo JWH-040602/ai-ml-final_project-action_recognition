@@ -1,0 +1,16 @@
+﻿class,video,frames,idle_start_frames,idle_end_frames,action_frames
+jumpingjacks,jumpingjacks_1,122,0,0,122
+jumpingjacks,jumpingjacks_2,149,0,0,149
+jumpingjacks,jumpingjacks_45,377,85,78,214
+jumpingjacks,jumpingjacks_front,245,105,59,81
+jumpingjacks,jumpingjacks_side,438,115,126,197
+overheadextensions,overheadextensions_1,485,0,0,485
+overheadextensions,overheadextensions_2,215,0,0,215
+overheadextensions,overheadextensions_45,769,106,146,517
+overheadextensions,overheadextensions_front,535,126,60,349
+overheadextensions,overheadextensions_side,696,64,155,477
+squat,squat_1,306,0,0,306
+squat,squat_2,490,0,0,490
+squat,squat_45,762,165,91,506
+squat,squat_front,444,88,100,256
+squat,squat_side,754,154,143,457

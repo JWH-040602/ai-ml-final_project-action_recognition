@@ -1,0 +1,16 @@
+임계값(학습 데이터 기준) = 0.0090 m/frame
+  학습 stand 조각 중 정지 판정 94.5%, 학습 동작 프레임 중 정지 판정 26.3%
+
+실험 2           데모 동작 구간 0.937 · stand 구간 0.000 · 동작+stand 0.763
+실험 2 + 게이트     데모 동작 구간 0.645 · stand 구간 0.625 · 동작+stand 0.641
+데모 동작 구간에서 게이트가 잘못 켜진 비율: jumpingjacks 21.4%, overheadextensions 33.8%, squat 35.9%
+테스트 영상(동작만 있음) 프레임 중 정지 판정 비율:
+  jumpingjacks_test_back           9%
+  jumpingjacks_test_front          25%
+  jumpingjacks_test_side           14%
+  overheadextensions_test_back     29%
+  overheadextensions_test_front    63%
+  overheadextensions_test_side     10%
+  squat_test_back                  10%
+  squat_test_front                 48%
+  squat_test_side                  30%

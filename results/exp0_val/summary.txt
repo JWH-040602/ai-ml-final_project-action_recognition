@@ -1,0 +1,14 @@
+Baseline MLP · official val split (seed 42)
+window accuracy: 0.991  (110/111)
+video accuracy (평균 확률로 영상 1개당 1개 예측): 1.000
+
+confusion matrix (행=정답, 열=예측, 윈도우 수):
+  ['jumpingjacks', 'overheadextensions', 'squat']
+          jumpingjacks [27, 0, 1]
+    overheadextensions [0, 34, 0]
+                 squat [0, 0, 49]
+
+영상별:
+  jumpingjacks_side            acc=0.964        → jumpingjacks
+  overheadextensions_front     acc=1.000        → overheadextensions
+  squat_45                     acc=1.000        → squat

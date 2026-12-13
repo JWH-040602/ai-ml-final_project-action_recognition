@@ -1,0 +1,23 @@
+demo=demo_01  frames=6048  fps=30.0  stride=5  unknown=None
+검출 프레임 6045/6048
+정의한 클래스 구간 프레임 정확도: 0.937  (4440/4740)
+  그중 동작 3클래스 구간: 0.937  (4440/4740)
+  stand 구간에서 stand로 예측한 비율: 0.000  (0/1080)
+
+구간별 (정답 → 가장 많이 나온 예측, 비율, 평균 확신도):
+     0.0–3.0   s stand                → jumpingjacks         78%  conf=0.91
+     3.0–43.0  s squat                → squat                100%  conf=1.00  OK
+    43.0–54.0  s stand                → jumpingjacks         89%  conf=0.98
+    54.0–56.0  s transition           → overheadextensions   58%  conf=0.87
+    56.0–89.0  s overheadextensions   → overheadextensions   100%  conf=1.00  OK
+    89.0–97.0  s stand                → jumpingjacks         88%  conf=0.97
+    97.0–120.0 s jumpingjacks         → jumpingjacks         100%  conf=1.00  OK
+   120.0–130.0 s stand                → jumpingjacks         97%  conf=0.96
+   130.0–140.0 s overheadextensions   → overheadextensions   100%  conf=0.98  OK
+   140.0–147.0 s jumpingjacks         → jumpingjacks         98%  conf=0.97  OK
+   147.0–155.0 s squat                → squat                75%  conf=0.94  OK
+   155.0–160.0 s overheadextensions   → overheadextensions   77%  conf=0.89  OK
+   160.0–180.0 s overheadextensions   → overheadextensions   100%  conf=1.00  OK
+   180.0–184.0 s stand                → jumpingjacks         38%  conf=0.87
+   184.0–189.0 s transition           → jumpingjacks         73%  conf=0.90
+   189.0–201.0 s squat                → jumpingjacks         56%  conf=0.91  <-- 틀림

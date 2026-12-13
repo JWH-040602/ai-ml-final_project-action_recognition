@@ -1,0 +1,26 @@
+MLP · leave-one-video-out · data=raw_keypoints · seeds=[0, 1, 2]
+window accuracy: 0.785  (1015/1293)
+video accuracy (평균 확률로 영상 1개당 1개 예측): 0.800
+
+confusion matrix (행=정답, 열=예측, 윈도우 수):
+  ['jumpingjacks', 'overheadextensions', 'squat']
+          jumpingjacks [237, 0, 9]
+    overheadextensions [0, 427, 92]
+                 squat [84, 93, 351]
+
+영상별:
+  jumpingjacks_1               acc=1.000±0.000  → jumpingjacks
+  jumpingjacks_2               acc=0.750±0.000  → jumpingjacks
+  jumpingjacks_45              acc=1.000±0.000  → jumpingjacks
+  jumpingjacks_front           acc=1.000±0.000  → jumpingjacks
+  jumpingjacks_side            acc=0.964±0.000  → jumpingjacks
+  overheadextensions_1         acc=0.011±0.015  → squat   <-- 틀림
+  overheadextensions_2         acc=1.000±0.000  → overheadextensions
+  overheadextensions_45        acc=1.000±0.000  → overheadextensions
+  overheadextensions_front     acc=1.000±0.000  → overheadextensions
+  overheadextensions_side      acc=1.000±0.000  → overheadextensions
+  squat_1                      acc=1.000±0.000  → squat
+  squat_2                      acc=0.000±0.000  → overheadextensions   <-- 틀림
+  squat_45                     acc=1.000±0.000  → squat
+  squat_front                  acc=0.000±0.000  → jumpingjacks   <-- 틀림
+  squat_side                   acc=1.000±0.000  → squat

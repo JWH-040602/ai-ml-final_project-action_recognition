@@ -1,0 +1,15 @@
+﻿class,name,windows,window_acc,video_pred,p_jumpingjacks,p_overheadextensions,p_squat,p_stand,n_pred_jumpingjacks,n_pred_overheadextensions,n_pred_squat,n_pred_stand
+jumpingjacks,jumpingjacks_test_back,35,0.000±0.000,stand,0.0,0.019,0.002,0.979,0,0,0,105
+jumpingjacks,jumpingjacks_test_front,35,0.648±0.094,jumpingjacks,0.647,0.0,0.005,0.348,68,0,0,37
+jumpingjacks,jumpingjacks_test_side,35,0.629±0.070,jumpingjacks,0.633,0.003,0.001,0.363,66,0,0,39
+overheadextensions,overheadextensions_test_back,44,0.523±0.130,overheadextensions,0.0,0.527,0.001,0.472,0,69,0,63
+overheadextensions,overheadextensions_test_front,42,0.913±0.123,overheadextensions,0.0,0.843,0.0,0.156,0,115,0,11
+overheadextensions,overheadextensions_test_side,43,0.558±0.066,overheadextensions,0.002,0.623,0.0,0.375,0,72,0,57
+squat,squat_test_back,43,0.721±0.019,squat,0.0,0.0,0.726,0.274,0,0,93,36
+squat,squat_test_front,44,1.000±0.000,squat,0.0,0.0,0.925,0.075,0,0,132,0
+squat,squat_test_side,32,0.875±0.000,squat,0.0,0.001,0.889,0.11,0,0,84,12
+stand,jumpingjacks_test_back__start,1,1.000±0.000,stand,0.0,0.0,0.003,0.997,0,0,0,3
+stand,jumpingjacks_test_front__start,3,1.000±0.000,stand,0.002,0.0,0.019,0.979,0,0,0,9
+stand,squat_test_front__end,2,0.000±0.000,squat,0.0,0.0,0.802,0.198,0,0,6,0
+stand,squat_test_front__start,1,0.000±0.000,squat,0.0,0.0,0.659,0.341,0,0,3,0
+stand,squat_test_side__start,3,0.667±0.471,stand,0.0,0.0,0.489,0.511,0,0,3,6

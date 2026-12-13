@@ -1,0 +1,20 @@
+MLP · train=raw_keypoints(15 videos) → test=test_keypoints · seeds=[0, 1, 2]
+window accuracy: 0.791  (883/1116)
+video accuracy (평균 확률로 영상 1개당 1개 예측): 0.778
+
+confusion matrix (행=정답, 열=예측, 윈도우 수):
+  ['jumpingjacks', 'overheadextensions', 'squat']
+          jumpingjacks [225, 0, 114]
+    overheadextensions [4, 353, 30]
+                 squat [0, 85, 305]
+
+영상별:
+  jumpingjacks_test_back       acc=0.000±0.000  → squat   <-- 틀림
+  jumpingjacks_test_front      acc=1.000±0.000  → jumpingjacks
+  jumpingjacks_test_side       acc=1.000±0.000  → jumpingjacks
+  overheadextensions_test_back acc=0.773±0.019  → overheadextensions
+  overheadextensions_test_front acc=1.000±0.000  → overheadextensions
+  overheadextensions_test_side acc=0.969±0.011  → overheadextensions
+  squat_test_back              acc=0.341±0.048  → overheadextensions   <-- 틀림
+  squat_test_front             acc=1.000±0.000  → squat
+  squat_test_side              acc=1.000±0.000  → squat

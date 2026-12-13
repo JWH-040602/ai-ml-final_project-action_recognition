@@ -1,0 +1,17 @@
+start_s,end_s,label,note
+0.0,3.0,stand,stand and ready to squat
+3.0,43.0,squat,
+43.0,54.0,stand,stand and ready to squat
+54.0,56.0,transition,ready to overheadextensions
+56.0,89.0,overheadextensions,
+89.0,97.0,stand,
+97.0,120.0,jumpingjacks,
+120.0,130.0,stand,
+130.0,140.0,overheadextensions,
+140.0,147.0,jumpingjacks,
+147.0,155.0,squat,
+155.0,160.0,overheadextensions,
+160.0,180.0,overheadextensions,overheadextensions with turnning(side->back->side->front)
+180.0,184.0,stand,
+184.0,189.0,transition,turn to side and ready to squat
+189.0,201.0,squat,squat(side) with stretching arm to front

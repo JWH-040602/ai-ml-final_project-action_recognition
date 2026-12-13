@@ -1,0 +1,10 @@
+﻿class,name,windows,window_acc,video_pred,p_jumpingjacks,p_overheadextensions,p_squat,n_pred_jumpingjacks,n_pred_overheadextensions,n_pred_squat
+jumpingjacks,jumpingjacks_test_back,38,0.772±0.118,jumpingjacks,0.758,0.24,0.002,88,26,0
+jumpingjacks,jumpingjacks_test_front,40,1.000±0.000,jumpingjacks,1.0,0.0,0.0,120,0,0
+jumpingjacks,jumpingjacks_test_side,35,1.000±0.000,jumpingjacks,1.0,0.0,0.0,105,0,0
+overheadextensions,overheadextensions_test_back,44,1.000±0.000,overheadextensions,0.0,0.999,0.001,0,132,0
+overheadextensions,overheadextensions_test_front,42,1.000±0.000,overheadextensions,0.0,1.0,0.0,0,126,0
+overheadextensions,overheadextensions_test_side,43,1.000±0.000,overheadextensions,0.011,0.989,0.0,0,129,0
+squat,squat_test_back,43,1.000±0.000,squat,0.002,0.0,0.997,0,0,129
+squat,squat_test_front,50,1.000±0.000,squat,0.0,0.0,1.0,0,0,150
+squat,squat_test_side,37,1.000±0.000,squat,0.0,0.0,1.0,0,0,111

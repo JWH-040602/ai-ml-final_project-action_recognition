@@ -1,0 +1,11 @@
+# 개발·실행 환경: Python 3.9.25 (conda), CPU
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.3.3
+matplotlib==3.9.4
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+protobuf==4.25.3
+torch==2.8.0
+tqdm
+viser

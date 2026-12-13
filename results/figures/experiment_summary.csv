@@ -1,0 +1,6 @@
+﻿,LOO window acc,test window acc,demo: action segments,demo: stand → stand
+Exp1 raw,0.785,0.791,,
+Exp2 facing norm,1.0,0.977,0.937,0.0
+Exp3 +stand,0.791,0.658,0.865,0.829
+Exp4 +velocity,0.772,0.58,0.834,0.815
+Exp5 Exp2+gate,,,0.645,0.625

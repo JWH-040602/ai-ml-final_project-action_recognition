@@ -1,0 +1,10 @@
+﻿class,video,frames,idle_start_frames,idle_end_frames,action_frames
+jumpingjacks,jumpingjacks_test_back,587,38,0,549
+jumpingjacks,jumpingjacks_test_front,618,69,0,549
+jumpingjacks,jumpingjacks_test_side,547,0,0,547
+overheadextensions,overheadextensions_test_back,687,0,0,687
+overheadextensions,overheadextensions_test_front,654,0,0,654
+overheadextensions,overheadextensions_test_side,669,0,0,669
+squat,squat_test_back,672,0,0,672
+squat,squat_test_front,767,30,58,679
+squat,squat_test_side,570,62,0,508

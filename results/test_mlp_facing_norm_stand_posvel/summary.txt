@@ -1,0 +1,26 @@
+MLP · train=facing_norm_stand(15 videos) → test=test_facing_norm_stand · feature=posvel · seeds=[0, 1, 2]
+window accuracy: 0.580  (632/1089)
+video accuracy (평균 확률로 영상 1개당 1개 예측): 0.786
+
+confusion matrix (행=정답, 열=예측, 윈도우 수):
+  ['jumpingjacks', 'overheadextensions', 'squat', 'stand']
+          jumpingjacks [95, 70, 20, 130]
+    overheadextensions [0, 259, 2, 126]
+                 squat [0, 1, 254, 102]
+                 stand [0, 0, 6, 24]
+
+영상별:
+  jumpingjacks_test_back       acc=0.010±0.013  → stand   <-- 틀림
+  jumpingjacks_test_front      acc=0.419±0.013  → jumpingjacks
+  jumpingjacks_test_side       acc=0.476±0.013  → jumpingjacks
+  overheadextensions_test_back acc=0.659±0.049  → overheadextensions
+  overheadextensions_test_front acc=0.738±0.019  → overheadextensions
+  overheadextensions_test_side acc=0.612±0.022  → overheadextensions
+  squat_test_back              acc=0.465±0.019  → stand   <-- 틀림
+  squat_test_front             acc=0.811±0.028  → squat
+  squat_test_side              acc=0.906±0.051  → squat
+  jumpingjacks_test_back__start acc=1.000±0.000  → stand
+  jumpingjacks_test_front__start acc=1.000±0.000  → stand
+  squat_test_front__end        acc=0.000±0.000  → squat   <-- 틀림
+  squat_test_front__start      acc=1.000±0.000  → stand
+  squat_test_side__start       acc=1.000±0.000  → stand

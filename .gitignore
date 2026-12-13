@@ -1,0 +1,23 @@
+# 원본·데모 영상은 올리지 않음 (최종 안내: 키포인트만 업로드)
+*.mp4
+*.mov
+*.MOV
+data/raw_videos/
+data/test_videos/
+
+# 자동 생성
+__pycache__/
+*.pyc
+.vscode/
+
+# 스크립트로 다시 만드는 중간 데이터
+data/facing_norm/
+data/facing_norm_stand/
+data/test_facing_norm/
+data/test_facing_norm_stand/
+data/dataset/
+data/processed/
+data/demo_videos/
+data/*_backup_*.csv
+data/demo_labels_original.csv
+results/demo/*.mp4

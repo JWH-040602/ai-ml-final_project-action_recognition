@@ -1,0 +1,16 @@
+﻿class,name,windows,window_acc,video_pred,p_jumpingjacks,p_overheadextensions,p_squat,n_pred_jumpingjacks,n_pred_overheadextensions,n_pred_squat
+jumpingjacks,jumpingjacks_1,7,1.000±0.000,jumpingjacks,1.0,0.0,0.0,21,0,0
+jumpingjacks,jumpingjacks_2,8,0.750±0.000,jumpingjacks,0.785,0.0,0.215,18,0,6
+jumpingjacks,jumpingjacks_45,24,1.000±0.000,jumpingjacks,0.999,0.001,0.0,72,0,0
+jumpingjacks,jumpingjacks_front,15,1.000±0.000,jumpingjacks,0.998,0.0,0.002,45,0,0
+jumpingjacks,jumpingjacks_side,28,0.964±0.000,jumpingjacks,0.925,0.004,0.071,81,0,3
+overheadextensions,overheadextensions_1,31,0.011±0.015,squat,0.0,0.215,0.785,0,1,92
+overheadextensions,overheadextensions_2,13,1.000±0.000,overheadextensions,0.0,0.999,0.0,0,39,0
+overheadextensions,overheadextensions_45,50,1.000±0.000,overheadextensions,0.001,0.999,0.0,0,150,0
+overheadextensions,overheadextensions_front,34,1.000±0.000,overheadextensions,0.0,1.0,0.0,0,102,0
+overheadextensions,overheadextensions_side,45,1.000±0.000,overheadextensions,0.0,1.0,0.0,0,135,0
+squat,squat_1,19,1.000±0.000,squat,0.006,0.0,0.994,0,0,57
+squat,squat_2,31,0.000±0.000,overheadextensions,0.002,0.998,0.0,0,93,0
+squat,squat_45,49,1.000±0.000,squat,0.0,0.0,1.0,0,0,147
+squat,squat_front,28,0.000±0.000,jumpingjacks,0.943,0.0,0.057,84,0,0
+squat,squat_side,49,1.000±0.000,squat,0.001,0.0,0.999,0,0,147

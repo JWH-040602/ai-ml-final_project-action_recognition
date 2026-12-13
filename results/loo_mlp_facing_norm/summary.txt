@@ -1,0 +1,26 @@
+MLP · leave-one-video-out · data=facing_norm · seeds=[0, 1, 2]
+window accuracy: 1.000  (1293/1293)
+video accuracy (평균 확률로 영상 1개당 1개 예측): 1.000
+
+confusion matrix (행=정답, 열=예측, 윈도우 수):
+  ['jumpingjacks', 'overheadextensions', 'squat']
+          jumpingjacks [246, 0, 0]
+    overheadextensions [0, 519, 0]
+                 squat [0, 0, 528]
+
+영상별:
+  jumpingjacks_1               acc=1.000±0.000  → jumpingjacks
+  jumpingjacks_2               acc=1.000±0.000  → jumpingjacks
+  jumpingjacks_45              acc=1.000±0.000  → jumpingjacks
+  jumpingjacks_front           acc=1.000±0.000  → jumpingjacks
+  jumpingjacks_side            acc=1.000±0.000  → jumpingjacks
+  overheadextensions_1         acc=1.000±0.000  → overheadextensions
+  overheadextensions_2         acc=1.000±0.000  → overheadextensions
+  overheadextensions_45        acc=1.000±0.000  → overheadextensions
+  overheadextensions_front     acc=1.000±0.000  → overheadextensions
+  overheadextensions_side      acc=1.000±0.000  → overheadextensions
+  squat_1                      acc=1.000±0.000  → squat
+  squat_2                      acc=1.000±0.000  → squat
+  squat_45                     acc=1.000±0.000  → squat
+  squat_front                  acc=1.000±0.000  → squat
+  squat_side                   acc=1.000±0.000  → squat

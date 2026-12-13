@@ -1,0 +1,45 @@
+MLP · leave-one-video-out · data=facing_norm_stand · feature=posvel · seeds=[0, 1, 2]
+window accuracy: 0.772  (940/1218)
+video accuracy (평균 확률로 영상 1개당 1개 예측): 0.848
+
+confusion matrix (행=정답, 열=예측, 윈도우 수):
+  ['jumpingjacks', 'overheadextensions', 'squat', 'stand']
+          jumpingjacks [66, 19, 7, 40]
+    overheadextensions [3, 321, 9, 54]
+                 squat [0, 4, 305, 72]
+                 stand [0, 57, 13, 248]
+
+영상별:
+  jumpingjacks_1               acc=0.619±0.135  → jumpingjacks
+  jumpingjacks_2               acc=0.375±0.000  → jumpingjacks
+  jumpingjacks_45              acc=0.359±0.036  → stand   <-- 틀림
+  jumpingjacks_45__end         acc=1.000±0.000  → stand
+  jumpingjacks_45__start       acc=1.000±0.000  → stand
+  jumpingjacks_front           acc=0.750±0.204  → jumpingjacks
+  jumpingjacks_front__end      acc=1.000±0.000  → stand
+  jumpingjacks_front__start    acc=1.000±0.000  → stand
+  jumpingjacks_side            acc=0.583±0.068  → jumpingjacks
+  jumpingjacks_side__end       acc=1.000±0.000  → stand
+  jumpingjacks_side__start     acc=1.000±0.000  → stand
+  overheadextensions_1         acc=0.989±0.015  → overheadextensions
+  overheadextensions_2         acc=0.897±0.036  → overheadextensions
+  overheadextensions_45        acc=0.515±0.000  → overheadextensions
+  overheadextensions_45__end   acc=1.000±0.000  → stand
+  overheadextensions_45__start acc=1.000±0.000  → stand
+  overheadextensions_front     acc=1.000±0.000  → overheadextensions
+  overheadextensions_front__end acc=0.000±0.000  → overheadextensions   <-- 틀림
+  overheadextensions_front__start acc=0.000±0.000  → overheadextensions   <-- 틀림
+  overheadextensions_side      acc=0.856±0.042  → overheadextensions
+  overheadextensions_side__end acc=0.296±0.139  → overheadextensions   <-- 틀림
+  overheadextensions_side__start acc=0.111±0.157  → overheadextensions   <-- 틀림
+  squat_1                      acc=0.930±0.025  → squat
+  squat_2                      acc=0.892±0.066  → squat
+  squat_45                     acc=0.635±0.015  → squat
+  squat_45__end                acc=1.000±0.000  → stand
+  squat_45__start              acc=1.000±0.000  → stand
+  squat_front                  acc=0.792±0.078  → squat
+  squat_front__end             acc=0.667±0.471  → stand
+  squat_front__start           acc=0.583±0.425  → stand
+  squat_side                   acc=0.805±0.043  → squat
+  squat_side__end              acc=0.875±0.102  → stand
+  squat_side__start            acc=1.000±0.000  → stand

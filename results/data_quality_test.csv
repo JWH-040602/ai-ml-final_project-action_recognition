@@ -1,0 +1,10 @@
+﻿class,video,fps,frames,detected_%,max_gap,windows,jitter,spikes,bone_CV_%,lowvis_%,wrist_lowvis_%,hip_ankle_range_m,knee_range_deg,knee_min_deg,elbow_range_deg,shoulder_range_deg,wrist_above_head_%,wrist_range_m,ankle_spread_m
+jumpingjacks,jumpingjacks_test_back,30.0,587,100.0,0,38,0.019,51,9.7,8.7,17.0,0.071,11,161,81,113,21,0.766,0.411
+jumpingjacks,jumpingjacks_test_front,30.0,618,100.0,0,40,0.0145,0,7.2,3.3,0.0,0.109,8,141,64,116,20,0.775,0.383
+jumpingjacks,jumpingjacks_test_side,30.0,547,100.0,0,35,0.0294,175,10.4,32.0,50.5,0.071,34,136,37,126,18,0.856,0.16
+overheadextensions,overheadextensions_test_back,30.0,687,100.0,0,44,0.0084,0,10.3,29.5,62.7,0.028,6,161,88,14,62,0.336,0.065
+overheadextensions,overheadextensions_test_front,30.0,654,100.0,0,42,0.0046,0,5.8,49.8,94.0,0.025,4,150,56,7,100,0.199,0.032
+overheadextensions,overheadextensions_test_side,30.0,669,100.0,0,43,0.0146,119,11.1,34.2,75.0,0.029,5,164,74,14,79,0.52,0.058
+squat,squat_test_back,30.0,672,100.0,0,43,0.014,5,7.2,30.2,100.0,0.305,74,96,62,19,0,0.192,0.153
+squat,squat_test_front,30.0,767,100.0,0,50,0.0065,0,7.7,2.8,0.0,0.266,75,74,26,31,0,0.059,0.055
+squat,squat_test_side,30.0,570,100.0,0,37,0.0083,0,5.8,36.3,78.9,0.248,64,102,29,25,0,0.049,0.135
