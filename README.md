@@ -29,7 +29,7 @@ CPU로 약 10~20분. 단계별로 실행하려면 아래 순서를 따른다.
 | 1. 데이터 품질 점검 | `python scripts/p1_3_check_quality.py` (`--test`) | `results/data_quality*.csv` |
 | 2. 몸 방향 정규화 | `python scripts/p1_4_normalize_facing.py` / `--src test_keypoints --dst test_facing_norm` | `data/facing_norm`, `data/test_facing_norm` |
 | 3. 앞·뒤 정지 구간 → stand (실험 3·4용) | `python scripts/p1_5_relabel_idle.py` / `--src test_facing_norm --dst test_facing_norm_stand` | `data/facing_norm_stand`, `data/test_facing_norm_stand` |
-| 4. 제공 베이스라인 학습 | `python scripts/p2_create_dataset.py` → `python scripts/p3_train_mlp.py` | `data/dataset`, `checkpoints/best_mlp.pth` |
+| 4. 제공 베이스라인 학습·예측 | `python scripts/p2_create_dataset.py` → `python scripts/p3_train_mlp.py` → `python scripts/p4_predict.py` | `data/dataset`, `checkpoints/best_mlp.pth`, 테스트 영상 1개 예측(브라우저 viser 재생, Ctrl+C로 종료) |
 | 5. 평가 (실험 0~4) | `python scripts/p3_2_evaluate.py --mode val / loo / test --data <폴더> [--feature posvel]` | `results/exp0_val`, `loo_*`, `test_*` |
 | 6. 최종 모델 학습·테스트 | `python scripts/p3_2_evaluate.py --mode test --data facing_norm --test-data test_facing_norm` | `checkpoints/final_mlp_facing_norm.pth`, `results/test_mlp_facing_norm` |
 | 7. 데모 (연속 영상) | `python scripts/p4_1_demo.py --data facing_norm` | `results/demo/*_timeline.png, *_summary.txt` |
