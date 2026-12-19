@@ -42,7 +42,7 @@ def create_height_corrected_target(raw_seq):
     LEFT_FOOT = 31
     RIGHT_FOOT = 32
 
-    # 모든 프레임에서 발의 y값 중 최소값 → ground level
+    # 프레임마다 두 발끝(31, 32) 중 낮은 y값을 그 프레임의 지면(ground)으로 사용
     foot_y = np.minimum(seq[:, LEFT_FOOT, 1], seq[:, RIGHT_FOOT, 1])
     
     # reshape to (T,1) → broadcast to (T,33)

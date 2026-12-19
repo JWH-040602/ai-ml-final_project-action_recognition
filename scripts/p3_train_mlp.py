@@ -15,8 +15,6 @@ BATCH_SIZE = 16
 EPOCHS = 30
 LEARNING_RATE = 0.001
 
-# TODO (Optional):
-# Design a domain-specific model for your motion classification task.
 class ActionMLP(nn.Module):
     def __init__(self, input_size=30 * 99, num_classes=2):
         super().__init__()

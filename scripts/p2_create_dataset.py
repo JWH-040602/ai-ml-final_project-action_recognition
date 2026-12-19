@@ -102,7 +102,6 @@ def build_dataset():
 
     for class_dir in class_dirs:
         label = labels[class_dir.name]
-        # paths = sorted(class_dir.glob("*.npy"))
         paths = sorted(list(class_dir.glob("*.npz")) +
     list(class_dir.glob("*.npy")))
 
@@ -119,12 +118,6 @@ def build_dataset():
             for path in selected_paths:
                 motion = load_raw_keypoints(path)
                 
-                # TODO (Optional):
-                # 1. Design custom input features from motion data
-                #    (e.g., joint angles, distances, or velocities).
-                #
-                # 2. Generate labels directly from motion data
-                #    instead of using folder names.
                 
                 sequences = create_sequences(motion)
 

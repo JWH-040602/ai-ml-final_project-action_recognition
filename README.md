@@ -14,6 +14,7 @@ conda create -n ai_ml_final python=3.9
 conda activate ai_ml_final
 pip install -r requirements.txt
 ```
+- Windows에서는 **Anaconda Prompt**처럼 conda 환경이 켜진 터미널에서 실행한다. conda가 켜지지 않은 터미널에서 `python`을 입력하면 Microsoft Store 바로가기가 실행되어 스크립트가 돌지 않는다. (`python --version`이 3.9.x로 나오면 정상)
 
 ## 결과 재현 (README만 보고 실행)
 레포 폴더에서 한 줄로 전체 재현 (키포인트 → 정규화 → 학습 → 평가 → 데모 → 그림):
