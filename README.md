@@ -4,7 +4,7 @@
 **스쿼트(squat) · 오버헤드 익스텐션(overheadextensions) · 점핑잭(jumpingjacks)** 을 분류한다.
 세 동작은 각각 하체만 / 팔만 / 전신을 써서, 모델이 맞는 신체 부위의 움직임을 보는지 확인할 수 있다.
 
-- 원본 영상(본인 촬영·YouTube)은 올리지 않고 **키포인트 파일만** 올린다. 영상 출처·촬영 조건은 `data/video_log.csv`
+- 원본 영상(직접 촬영·YouTube)은 올리지 않고 **키포인트 파일만** 업로드. 영상 출처·촬영 조건은 `data/video_log.csv`
 - 최종 모델: **실험 2 – 몸 방향 정규화 + 제공 베이스라인 MLP** (`checkpoints/final_mlp_facing_norm.pth`)
 
 ## 환경
